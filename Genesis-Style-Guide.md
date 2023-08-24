@@ -10,7 +10,7 @@ Genesis follows an open style of formatting that is focused towards providing a 
 
 **variables:**
 
-Variables inside of genesis always use _camelCase_ and generally only modify a few things depending on the context of the variable itself. The key take aways listed below better dictates also how you should handle variables as a whole, but at the end of the day the user is left the discretion to decide how they wish to implement these suggestion.
+Variables inside of genesis always use _camelCase_ and generally only modify a few things depending on the context of the variable itself. The key principles listed below better dictates also how you should handle variables as a whole, but at the end of the day the user is left the discretion to decide how they wish to implement these suggestion.
 
 how to format variables:
 
@@ -20,6 +20,7 @@ how to format variables:
 |member variable|`int m_memberVariable { 10 };`|
 |global variable|`int g_globalVariable { 10 };`|
 
+KEY PRINCIPLES OF VARIABLES:
 * Always use camelCase when creating a variable.
 * Prefer explicit declaration of variables instead of explicit unless the type is obvious or is only meant to exist temporarily. `e.g. loops`
 * Always prefer brace initialization when viable.
